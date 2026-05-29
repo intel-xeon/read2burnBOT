@@ -6,3 +6,5 @@ Generate a Read2Burn URL to securely share a secret.
 4. run <code>read2burn</code>
 
 enjoy!
+
+[![asciicast](https://asciinema.org/a/WbBRyf7NaTVrZ3C7.svg)](https://asciinema.org/a/WbBRyf7NaTVrZ3C7)
